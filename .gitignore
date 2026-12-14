@@ -1,0 +1,17 @@
+# NUNCA publicar: chaves, segredos, saves locais e backups do projeto
+*.jks
+*.keystore
+*.pem
+*.p12
+*.key
+id_rsa*
+id_ed25519*
+*.env
+.env*
+.android/
+*backup*
+*Backups*/
+*.localstorage
+save*.json
+*save*.json
+.DS_Store
